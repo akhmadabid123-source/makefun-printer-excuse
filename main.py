@@ -7,6 +7,13 @@ and picks a fresher betrayal: the printer happily prints the trivial
 office list, then reads the one document with a deadline and a slightly
 embarrassing line item, and develops morals about exactly that item.
 The punch word is last: minibar.
+
+Revision after the internal margin tournament: the runner-up angles
+(wrong-wedding speech, the boss's 300-page "quick skim" queue, two
+weeks' notice on a resignation) all leaned on personification the field
+already uses heavily. The minibar line won on criteria 1-2 because the
+deadline is inside the line ("due in ten minutes") and the surprise is
+specific rather than stock: not a jam, not toner, a conscience.
 """
 
 import os
